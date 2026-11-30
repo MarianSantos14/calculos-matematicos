@@ -1,8 +1,7 @@
-
 import { useState } from 'react'
-import Matrizes from './Matrizes'
-import Determinante from './Determinante'
-import Pitagoras from './Pitagoras'
+import Matrizes from './components/Matrizes'
+import Determinante from './components/Determinante'
+import Pitagoras from './components/Pitagoras'
 
 function App() {
   const [pagina, setPagina] = useState('matrizes')

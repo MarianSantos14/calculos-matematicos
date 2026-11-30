@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 
 function Determinante() {
@@ -183,7 +182,7 @@ function Determinante() {
       )}
 
       {/* EXPLICAÇÃO */}
-      <div className="mt-8 rounded-xl bg-white p-4 text-sm leading-relaxed text-gray-600">
+      <div className="mt-8 rounded-xl bg-white p-4 text-sm leading-relaxed text-gray-600 text-center">
         <h3 className="mb-2 font-bold text-pink-800">
           Fórmulas:
         </h3>
